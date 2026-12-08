@@ -1,0 +1,10 @@
+{
+  "site": {
+    "title": "Recomp News",
+    "baseUrl": "https://stormy1701.github.io/recomp-news"
+  },
+  "games": [
+    { "id": "dd2e", "name": "Destruction Derby 2 Enhanced" },
+    { "id": "gte", "name": "Gran Turismo Enhanced" }
+  ]
+}

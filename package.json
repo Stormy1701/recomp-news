@@ -1,0 +1,16 @@
+{
+  "name": "recomp-news-feed",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/build.mjs && npx --yes serve dist"
+  },
+  "engines": {
+    "node": ">=20.12"
+  },
+  "dependencies": {
+    "mammoth": "^1.13.1",
+    "turndown": "^7.2.5"
+  }
+}
