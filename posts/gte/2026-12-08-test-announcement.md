@@ -1,6 +1,7 @@
 ---
 title: Test announcement
 type: announcement
+image: images/test-announcement-banner.png
 ---
 
 This is a test announcement for Gran Turismo Enhanced, checking that the news feed reaches the game.
