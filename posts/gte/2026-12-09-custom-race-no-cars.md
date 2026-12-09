@@ -2,6 +2,7 @@
 title: Known issues
 type: news
 pinned: true
+date: 2026-12-09 17:20
 summary: On a new install, the Custom Race car page is empty. Run one race first.
 ---
 
